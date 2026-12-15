@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Beit Nour — one-page storefront
+   Sofra Studio — one-page storefront
    Static HTML + CSS. The cart drawer is a front-end prototype of the
    WooCommerce mini-cart, so the markup keeps the same shape.
 
@@ -647,4 +647,4 @@ a { color: inherit; text-decoration: none; }
   .btn { width: 100%; }
   .header__actions .cart-button { width: auto; }
   .cart-item { grid-template-columns: 54px 1fr auto; }
-                   }
+}
