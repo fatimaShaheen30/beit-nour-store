@@ -1,4 +1,4 @@
-/* Nile Atelier — storefront behaviour. No dependencies.
+/* Beit Cairo — storefront behaviour. No dependencies.
    The cart is held in memory: this is a design prototype of the
    WooCommerce mini-cart, not a live checkout. */
 (function () {
